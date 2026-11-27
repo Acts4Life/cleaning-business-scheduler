@@ -1,0 +1,11 @@
+{
+  "_comment": "Fictional clients for the demo. Days: mon..sun. Durations in minutes (low, high); omit for 'unknown'.",
+  "clients": [
+    {"id": "client_a", "name": "Client A (weekly, Tue/Wed only)", "allowed_days": ["tue", "wed"], "duration": [150, 180], "preferred_day": "tue"},
+    {"id": "client_b", "name": "Client B (new house, needs a first visit)", "needs_observation": true},
+    {"id": "client_c", "name": "Client C (big house)", "duration": [210, 240], "heavy": true},
+    {"id": "client_d", "name": "Client D (mornings only)", "duration": [120, 150], "window": ["08:00", "12:00"]},
+    {"id": "client_e", "name": "Client E (never the same day as Client C)", "duration": [120, 120], "heavy": true, "banned_with": ["client_c"]},
+    {"id": "client_f", "name": "Client F (away Thursday)", "duration": [90, 120], "unavailable": ["2026-03-12"]}
+  ]
+}

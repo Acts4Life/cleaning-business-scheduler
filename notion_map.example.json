@@ -1,0 +1,18 @@
+{
+  "_comment": "Copy to notion_map.json and replace every value with the REAL property/database names from the owner's workspace. The assistant extends existing databases; it does not create new client lists.",
+  "clients_database_id": "FILL_IN",
+  "visits_database_id": "FILL_IN",
+  "clients": {
+    "name": "FILL_IN (title property)",
+    "allowed_days": "FILL_IN (text like 'Tue, Wed')",
+    "duration_low_min": "FILL_IN (number, minutes) or leave unmapped",
+    "duration_high_min": "FILL_IN (number, minutes) or leave unmapped",
+    "heavy": "FILL_IN (checkbox) optional",
+    "needs_observation": "FILL_IN (checkbox) optional"
+  },
+  "visits": {
+    "scheduled_time": "FILL_IN (date property, mirror of the Calendar time)",
+    "calendar_event_id": "FILL_IN (text)",
+    "status": "FILL_IN (select)"
+  }
+}
